@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1a535c 0%, #2d7a8a 100%);
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+}
+
+h1 {
+    color: #ecf0f1;
+    margin: 1rem 0;
+    font-size: 8vmin;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 70vmin;
+    width: 70vmin;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 1.5vmin;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 2vmin;
+    border-radius: 1rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 0.8rem;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    font-size: 8vmin;
+    background-color: #4ecdc4;
+    color: #1a535c;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.box:hover:not(:disabled) {
+    background-color: #45b8b0;
+    transform: scale(0.98);
+}
+
+.box:disabled {
+    cursor: not-allowed;
+}
+
+#msg {
+    font-size: 8vmin;
+    color: #ecf0f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    min-height: 8vmin;
+}
+
+#new-game-btn,
+#reset-btn {
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    background-color: #f78fb3;
+    color: #1a535c;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#new-game-btn:hover,
+#reset-btn:hover {
+    background-color: #f5699b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.msg-container {
+    height: auto;
+    min-height: 100vmin;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
+.hide{
+    display: none;;
+}
+
+.reset-btn-hide{
+    display: none;
+}
+
+.game-hide{
+    display: none;
+}
+
